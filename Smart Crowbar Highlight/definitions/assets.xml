@@ -1,0 +1,16 @@
+<assets path="assets/">
+    <group name="units/payday2/pickups/gen_pku_crowbar/">
+        <file
+            :name="gen_pku_crowbar.material_config"
+            :path="crowbar.xml"
+        />
+        <file
+            :name="gen_pku_crowbar_stack.material_config"
+            :path="crowbar_stack.xml"
+        />
+        <file
+            :name="gen_pku_crowbar_outline.material_config"
+            :path="crowbar_outline.xml"
+        />
+    </group>
+</assets>

@@ -18,6 +18,10 @@
         />
     </keybinds>
     <update
-        
+        identifier = "smart_crowbar_highlight"
+        meta = "https://github.com/TobiasGronli/Mods/releases/download/crowbar/meta.json"
+        patchnotes = "https://github.com/TobiasGronli/Mods/blob/main/changelog.txt"
     />
+    <:include src="definitions/assets.xml"/>
+    <:include src="definitions/hooks.xml"/>
 </mod>

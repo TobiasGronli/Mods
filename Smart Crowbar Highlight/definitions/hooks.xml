@@ -1,0 +1,26 @@
+<hooks script_path="lua/" hook_id="lib/">
+    <post
+        :script_path="core.lua"
+        :hook_id="managers/objectinteractionmanager"
+    />
+    <post
+        :script_path="interaction.lua"
+        :hook_id="units/interactions/interactionext"
+    />
+    <post
+        :script_path="dim_carry.lua"
+        :hook_id="managers/playermanager"
+    />
+    <post
+        :script_path="dim_proximity.lua"
+        :hook_id="managers/enemymanager"
+    />
+    <post
+        :script_path="menu.lua"
+        :hook_id="managers/menumanager"
+    />
+    <post
+        :script_path="dev_tools/range_interact.lua"
+        :hook_id="units/interactions/interactionext"
+    />
+</hooks>
