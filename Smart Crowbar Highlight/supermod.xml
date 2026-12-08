@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mod
+    name = "Smart Crowbar Highlight"
+    description = "See and control the crowbar highlight to your liking"
+    author = "Vanilla"
+    image = "images/crowbar.png"
+    version = "1.0.0"
+>
+    <keybinds>
+        <keybind
+            keybind_id = "crowbar_toggle_highlight"
+            name = "Toggle Crowbar Highlight"
+            description = "Turn highlight on or off with a press. Resets each heist unless persistent mode is on"
+            script_path = "lua/highlight_toggle.lua"
+            run_in_menu = "false"
+            run_in_game = "true"
+            localized = "false"
+        />
+    </keybinds>
+    <update
+        
+    />
+</mod>
